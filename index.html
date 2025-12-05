@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prerana HS Portfolio</title>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* General Styles */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: #f0f0f0;
+        }
+
+        header {
+            background-color: #1e1e1e;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #f0f0f0;
+        }
+
+        header h1 {
+            margin: 10px 0 5px;
+        }
+
+        header p {
+            margin: 0;
+            color: #aaa;
+        }
+
+        /* Social Links */
+        .social-links a {
+            margin: 0 10px;
+            color: #f0f0f0;
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        .social-links a:hover {
+            color: #0077b5; /* LinkedIn hover color */
+        }
+
+        /* Navigation Buttons */
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #1a1a1a;
+        }
+
+        nav button {
+            background-color: #333;
+            color: #f0f0f0;
+            border: none;
+            padding: 15px 25px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        nav button:hover {
+            background-color: #555;
+        }
+
+        /* Sections */
+        section {
+            display: none;
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section.active {
+            display: block;
+        }
+
+        h2 {
+            border-bottom: 2px solid #555;
+            padding-bottom: 10px;
+        }
+
+        /* Skills */
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skills-list div {
+            background-color: #333;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+
+        /* Projects */
+        .project {
+            background-color: #1a1a1a;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+
+        /* Contact Form */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input, textarea {
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        button.submit-btn {
+            width: 150px;
+            background-color: #333;
+            color: #f0f0f0;
+            cursor: pointer;
+        }
+
+        button.submit-btn:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <img src="profile.jpg" alt="Profile Picture">
+        <h1>Prerana HS</h1>
+        <p>Computer Science Student | 3rd Year, 5th Semester</p>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/prerana-h-s-a947ab315?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/preranagowda454-afk" target="_blank">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="Prerana_Resume.pdf" target="_blank">
+                <i class="fas fa-file"></i> Resume
+            </a>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <button onclick="showSection('home')">Home</button>
+        <button onclick="showSection('about')">About</button>
+        <button onclick="showSection('skills')">Skills</button>
+        <button onclick="showSection('projects')">Projects</button>
+        <button onclick="showSection('education')">Education</button>
+        <button onclick="showSection('contact')">Contact</button>
+    </nav>
+
+    <!-- Sections -->
+    <section id="home" class="active">
+        <h2>Welcome</h2>
+        <p>Hello! I am Prerana HS, a passionate Computer Science student with a keen interest in software development, web design, and innovative technology projects. Explore my portfolio to learn more about my skills and work.</p>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am currently in my 3rd year, 5th semester of Computer Science. I enjoy coding, developing websites, and working on college projects that enhance my skills. I am always eager to learn new technologies and collaborate on exciting projects.</p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-list">
+            <div>HTML</div>
+            <div>CSS</div>
+            <div>JavaScript</div>
+            <div>Python</div>
+            <div>React</div>
+            <div>SQL</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project">
+            <h3>Website Portfolio</h3>
+            <p>Created a personal portfolio website using HTML, CSS, and JavaScript to showcase skills, projects, and resume.</p>
+        </div>
+        <div class="project">
+            <h3>College Project: Vehicle Management System</h3>
+            <p>Developed a web application to manage vehicle details efficiently with CRUD operations.</p>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <p><strong>College:</strong> XYZ College of Engineering</p>
+        <p><strong>Course:</strong> Computer Science</p>
+        <p><strong>Year/Semester:</strong> 3rd Year, 5th Semester</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form action="mailto:youremail@example.com" method="post" enctype="text/plain">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="submit-btn">Send</button>
+        </form>
+    </section>
+
+    <script>
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('section');
+            sections.forEach(sec => sec.classList.remove('active'));
+            document.getElementById(sectionId).classList.add('active');
+        }
+    </script>
+
+</body>
+</html>
